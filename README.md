@@ -1,33 +1,43 @@
-# 🖥️ Terminal Command Hub | DevTools Pro
+# 🛠️ DevOps Toolkit | System Development Tools
 
 <div align="center">
-  <img src="images/banner.jpg" alt="Terminal Command Hub Banner" width="100%" style="border-radius: 12px;">
+  <img src="images/banner.jpg" alt="DevOps Toolkit Banner" width="100%" style="border-radius: 12px;">
 </div>
 
-![Version](https://img.shields.io/badge/version-2.0-blue)
+![Version](https://img.shields.io/badge/version-1.0-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-purple)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
+![DevOps](https://img.shields.io/badge/DevOps-Ready-orange)
 
-> **Coleção profissional de comandos essenciais para diagnóstico de sites, DNS e e-mails**
+> **Guia completo de ferramentas, comandos e boas práticas para desenvolvimento de sistemas modernos**
 
 ## 📋 Sobre o Projeto
 
-O **Terminal Command Hub** é uma ferramenta web desenvolvida para profissionais de infraestrutura, desenvolvedores e administradores de sistemas. Oferece uma interface moderna e intuitiva para acessar rapidamente comandos essenciais de terminal utilizados em diagnósticos de rede, DNS, e-mails e troubleshooting de servidores.
+O **DevOps Toolkit** é uma plataforma web desenvolvida para profissionais de desenvolvimento de software, engenheiros DevOps e arquitetos de sistemas. Oferece um repositório centralizado de ferramentas essenciais, comandos práticos e boas práticas para o desenvolvimento moderno de sistemas, abrangendo desde controle de versão até containerização e CI/CD.
 
-### ✨ Funcionalidades
+### 🎯 Objetivo
 
-- 🔍 **Busca em tempo real** - Filtre comandos por título, descrição ou comando
-- 🏷️ **Filtros por categoria** - Organização por áreas de atuação (Network, DNS, Email, etc.)
-- 📊 **Estatísticas dinâmicas** - Visualize a quantidade total de comandos e por categoria
-- 🎨 **Interface moderna** - Design responsivo com Bootstrap 5 e Font Awesome
-- ⚡ **Performance otimizada** - Carregamento dinâmico dos comandos via JavaScript
+Centralizar o conhecimento sobre ferramentas DevOps em uma interface intuitiva, permitindo que desenvolvedores encontrem rapidamente os comandos e práticas necessárias para seu dia a dia.
+
+## ✨ Funcionalidades
+
+- 🔍 **Busca em tempo real** - Encontre rapidamente ferramentas, comandos ou tecnologias específicas
+- 🏷️ **Filtros por categoria** - Navegue por áreas como Versionamento, Containers, CI/CD, Cloud, Monitoramento
+- 📊 **Estatísticas dinâmicas** - Visualize a quantidade de ferramentas por categoria e total disponível
+- 🎨 **Interface moderna** - Design responsivo e clean com Bootstrap 5
+- ⚡ **Performance otimizada** - Carregamento dinâmico via JavaScript modular
+- 📱 **Totalmente responsivo** - Funciona perfeitamente em desktop, tablet e mobile
 
 ## 🚀 Tecnologias Utilizadas
 
-- **HTML5** - Estrutura semântica
-- **CSS3** - Estilização personalizada
-- **Bootstrap 5.3** - Framework CSS responsivo
-- **Font Awesome 6.4** - Ícones vetoriais
-- **Google Fonts (Inter)** - Tipografia moderna
-- **JavaScript ES6** - Lógica e interatividade
+| Tecnologia | Versão | Finalidade |
+|------------|--------|-------------|
+| HTML5 | - | Estrutura semântica |
+| CSS3 | - | Estilização personalizada |
+| Bootstrap | 5.3 | Framework CSS responsivo |
+| Font Awesome | 6.4 | Biblioteca de ícones |
+| Google Fonts | Inter | Tipografia moderna |
+| JavaScript | ES6 | Lógica e interatividade |
+
+
