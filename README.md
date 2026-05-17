@@ -15,10 +15,6 @@
 
 O **Terminal Command Hub** é uma ferramenta web desenvolvida para profissionais de infraestrutura, desenvolvedores e administradores de sistemas. Oferece uma interface moderna e intuitiva para acessar rapidamente comandos essenciais de terminal utilizados em diagnósticos de rede, DNS, e-mails e troubleshooting de servidores.
 
-<div align="center">
-  <img src="assets/images/demo-screenshot.png" alt="Demonstração da Interface" width="80%" style="border-radius: 8px;">
-</div>
-
 ### ✨ Funcionalidades
 
 - 🔍 **Busca em tempo real** - Filtre comandos por título, descrição ou comando
